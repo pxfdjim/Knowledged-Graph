@@ -1,0 +1,12 @@
+{
+  "provider": "dsv4pro",
+  "base_url": "https://api.deepseek.com/anthropic",
+  "api_key": "sk-caad587c041e412dab69d8923e81ce4f",
+  "model": "deepseek-v4-pro",
+  "temperature": 0.2,
+  "timeout_sec": 20,
+  "candidate_top_n": 300,
+  "community_report_top_n": 10,
+  "graph_structure_weight": 0.15,
+  "external_evidence_weight": 0.85
+}
