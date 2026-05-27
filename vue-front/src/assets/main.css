@@ -1,0 +1,157 @@
+@import './base.css';
+@import './css/theme.css';
+@import './css/linear-theme.css';
+@import './css/effects.css';
+@import './css/responsive.css';
+
+/* Linear设计风格 - 全局样式 */
+
+#app {
+  min-height: 100vh;
+  background: var(--linear-gradient-primary);
+  position: relative;
+  overflow-x: hidden;
+  font-family: var(--linear-font-family-zh);
+  color: var(--linear-gray-100);
+}
+
+/* 全局流光背景 */
+#app::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    linear-gradient(45deg,
+      transparent 0%,
+      rgba(59, 130, 246, 0.03) 25%,
+      rgba(139, 92, 246, 0.03) 50%,
+      rgba(59, 130, 246, 0.03) 75%,
+      transparent 100%
+    ),
+    radial-gradient(circle at 20% 30%, rgba(25, 118, 210, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(255, 152, 0, 0.05) 0%, transparent 50%);
+  background-size: 400% 400%, 300px 300px, 300px 300px;
+  animation: linear-flow 20s ease infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* 全局微噪点层 */
+#app::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+}
+
+/* 基础链接样式 */
+a {
+  text-decoration: none;
+  color: var(--linear-power-primary);
+  transition: color var(--linear-transition-fast);
+  position: relative;
+}
+
+a:hover {
+  color: var(--linear-power-secondary);
+}
+
+/* 基础按钮样式重置 */
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+/* 基础输入框样式 */
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: var(--linear-gray-800);
+  border: 1px solid var(--linear-gray-700);
+  border-radius: var(--linear-radius-md);
+  padding: var(--linear-spacing-sm) var(--linear-spacing-md);
+  transition: all var(--linear-transition-normal);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--linear-power-primary);
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.2);
+}
+
+/* 基础滚动条样式 */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--linear-gray-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--linear-gray-700);
+  border-radius: var(--linear-radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--linear-gray-600);
+}
+
+/* 基础选中文本样式 */
+::selection {
+  background-color: rgba(25, 118, 210, 0.3);
+  color: var(--linear-gray-100);
+}
+
+/* 基础聚焦样式 */
+:focus-visible {
+  outline: 2px solid var(--linear-power-primary);
+  outline-offset: 2px;
+}
+
+/* 触摸目标尺寸优化 - 移动设备 */
+@media (max-width: 768px) {
+  button,
+  .btn,
+  [role="button"],
+  input[type="submit"],
+  input[type="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* 为小按钮增加额外padding */
+  .btn-sm,
+  button[class*="btn-"]:not(.btn-lg):not(.btn-xl) {
+    padding-top: var(--linear-spacing-md);
+    padding-bottom: var(--linear-spacing-md);
+  }
+}
+
+/* 高对比度模式支持 */
+@media (prefers-contrast: high) {
+  :focus-visible {
+    outline-width: 3px;
+    outline-color: var(--linear-power-primary-dark);
+  }
+}
+
+
+
+

@@ -1,0 +1,13 @@
+backend/target/
+backend/*.log
+backend/task_*.log
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+frontend/*.log
+frontend/*.tsbuildinfo
+.services/
+.DS_Store
+*.db
+*.sqlite
+*.sqlite3

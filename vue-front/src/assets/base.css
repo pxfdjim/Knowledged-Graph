@@ -1,0 +1,60 @@
+/* Linear设计风格 - 基础样式系统 */
+/* 强制全站暗色模式 */
+
+:root {
+  /* 颜色方案 - Linear暗色主题 */
+  --color-background: #0c0e1a;
+  --color-background-soft: #111827;
+  --color-background-mute: #1a1f35;
+
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-hover: rgba(255, 255, 255, 0.2);
+
+  --color-heading: #f9fafb;
+  --color-text: #e5e7eb;
+  --color-text-muted: #9ca3af;
+
+  --section-gap: 160px;
+
+  /* 确保暗色模式 */
+  color-scheme: dark;
+}
+
+/* 覆盖系统偏好，强制使用暗色模式 */
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-background: #0c0e1a;
+    --color-background-soft: #111827;
+    --color-background-mute: #1a1f35;
+
+    --color-border: rgba(255, 255, 255, 0.1);
+    --color-border-hover: rgba(255, 255, 255, 0.2);
+
+    --color-heading: #f9fafb;
+    --color-text: #e5e7eb;
+    --color-text-muted: #9ca3af;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: var(--linear-line-height-normal);
+  font-family: var(--linear-font-family-ui);
+  font-size: var(--linear-font-size-base);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

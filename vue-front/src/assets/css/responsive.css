@@ -1,0 +1,384 @@
+/* Linear设计风格响应式工具类 */
+
+/* ===== 容器系统 ===== */
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: var(--linear-spacing-md);
+  padding-right: var(--linear-spacing-md);
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+    padding-left: var(--linear-spacing-lg);
+    padding-right: var(--linear-spacing-lg);
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+.container-full {
+  max-width: 100%;
+}
+
+.container-narrow {
+  max-width: 800px;
+}
+
+/* ===== 网格系统 ===== */
+
+.grid {
+  display: grid;
+  gap: var(--linear-spacing-lg);
+}
+
+.grid-tight {
+  gap: var(--linear-spacing-md);
+}
+
+.grid-loose {
+  gap: var(--linear-spacing-xl);
+}
+
+/* 列数 */
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+
+/* 响应式列数 */
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .sm\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .md\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .md\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lg\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1280px) {
+  .xl\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xl\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .xl\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .xl\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .xl\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}
+
+/* 跨列 */
+.col-span-1 { grid-column: span 1 / span 1; }
+.col-span-2 { grid-column: span 2 / span 2; }
+.col-span-3 { grid-column: span 3 / span 3; }
+.col-span-4 { grid-column: span 4 / span 4; }
+.col-span-5 { grid-column: span 5 / span 5; }
+.col-span-6 { grid-column: span 6 / span 6; }
+.col-span-12 { grid-column: span 12 / span 12; }
+
+@media (min-width: 768px) {
+  .md\:col-span-1 { grid-column: span 1 / span 1; }
+  .md\:col-span-2 { grid-column: span 2 / span 2; }
+  .md\:col-span-3 { grid-column: span 3 / span 3; }
+  .md\:col-span-4 { grid-column: span 4 / span 4; }
+  .md\:col-span-6 { grid-column: span 6 / span 6; }
+  .md\:col-span-12 { grid-column: span 12 / span 12; }
+}
+
+/* ===== 弹性布局 ===== */
+
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+.flex-col { flex-direction: column; }
+.flex-row { flex-direction: row; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-nowrap { flex-wrap: nowrap; }
+
+/* 对齐 */
+.items-start { align-items: flex-start; }
+.items-center { align-items: center; }
+.items-end { align-items: flex-end; }
+.justify-start { justify-content: flex-start; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+
+/* 间隙 */
+.gap-xs { gap: var(--linear-spacing-xs); }
+.gap-sm { gap: var(--linear-spacing-sm); }
+.gap-md { gap: var(--linear-spacing-md); }
+.gap-lg { gap: var(--linear-spacing-lg); }
+.gap-xl { gap: var(--linear-spacing-xl); }
+
+/* ===== 间距工具 ===== */
+
+/* 外边距 */
+.m-0 { margin: 0; }
+.m-xs { margin: var(--linear-spacing-xs); }
+.m-sm { margin: var(--linear-spacing-sm); }
+.m-md { margin: var(--linear-spacing-md); }
+.m-lg { margin: var(--linear-spacing-lg); }
+.m-xl { margin: var(--linear-spacing-xl); }
+
+.mx-0 { margin-left: 0; margin-right: 0; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mx-xs { margin-left: var(--linear-spacing-xs); margin-right: var(--linear-spacing-xs); }
+.mx-sm { margin-left: var(--linear-spacing-sm); margin-right: var(--linear-spacing-sm); }
+
+.my-0 { margin-top: 0; margin-bottom: 0; }
+.my-xs { margin-top: var(--linear-spacing-xs); margin-bottom: var(--linear-spacing-xs); }
+.my-sm { margin-top: var(--linear-spacing-sm); margin-bottom: var(--linear-spacing-sm); }
+
+/* 内边距 */
+.p-0 { padding: 0; }
+.p-xs { padding: var(--linear-spacing-xs); }
+.p-sm { padding: var(--linear-spacing-sm); }
+.p-md { padding: var(--linear-spacing-md); }
+.p-lg { padding: var(--linear-spacing-lg); }
+.p-xl { padding: var(--linear-spacing-xl); }
+
+.px-0 { padding-left: 0; padding-right: 0; }
+.px-xs { padding-left: var(--linear-spacing-xs); padding-right: var(--linear-spacing-xs); }
+.px-sm { padding-left: var(--linear-spacing-sm); padding-right: var(--linear-spacing-sm); }
+
+.py-0 { padding-top: 0; padding-bottom: 0; }
+.py-xs { padding-top: var(--linear-spacing-xs); padding-bottom: var(--linear-spacing-xs); }
+.py-sm { padding-top: var(--linear-spacing-sm); padding-bottom: var(--linear-spacing-sm); }
+
+/* ===== 显示/隐藏 ===== */
+
+.hidden { display: none; }
+.block { display: block; }
+.inline { display: inline; }
+.inline-block { display: inline-block; }
+
+/* 响应式显示 */
+@media (max-width: 639px) {
+  .sm\:hidden { display: none; }
+  .sm\:block { display: block; }
+  .sm\:inline { display: inline; }
+  .sm\:inline-block { display: inline-block; }
+  .sm\:flex { display: flex; }
+}
+
+@media (min-width: 640px) and (max-width: 767px) {
+  .sm-only\:hidden { display: none; }
+  .sm-only\:block { display: block; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .md-only\:hidden { display: none; }
+  .md-only\:block { display: block; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lg-only\:hidden { display: none; }
+  .lg-only\:block { display: block; }
+}
+
+@media (min-width: 1280px) {
+  .xl\:hidden { display: none; }
+  .xl\:block { display: block; }
+  .xl\:inline { display: inline; }
+  .xl\:inline-block { display: inline-block; }
+  .xl\:flex { display: flex; }
+}
+
+/* ===== 宽度和高度 ===== */
+
+/* 宽度 */
+.w-full { width: 100%; }
+.w-screen { width: 100vw; }
+.w-min { width: min-content; }
+.w-max { width: max-content; }
+
+.w-xs { width: 20rem; }   /* 320px */
+.w-sm { width: 24rem; }   /* 384px */
+.w-md { width: 28rem; }   /* 448px */
+.w-lg { width: 32rem; }   /* 512px */
+.w-xl { width: 36rem; }   /* 576px */
+
+/* 高度 */
+.h-full { height: 100%; }
+.h-screen { height: 100vh; }
+.h-min { height: min-content; }
+.h-max { height: max-content; }
+
+.h-xs { height: 20rem; }   /* 320px */
+.h-sm { height: 24rem; }   /* 384px */
+.h-md { height: 28rem; }   /* 448px */
+.h-lg { height: 32rem; }   /* 512px */
+.h-xl { height: 36rem; }   /* 576px */
+
+/* ===== 文本对齐 ===== */
+
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+@media (min-width: 640px) {
+  .sm\:text-left { text-align: left; }
+  .sm\:text-center { text-align: center; }
+  .sm\:text-right { text-align: right; }
+}
+
+@media (min-width: 768px) {
+  .md\:text-left { text-align: left; }
+  .md\:text-center { text-align: center; }
+  .md\:text-right { text-align: right; }
+}
+
+/* ===== 字体大小 ===== */
+
+.text-xs { font-size: var(--linear-font-size-xs); }
+.text-sm { font-size: var(--linear-font-size-sm); }
+.text-base { font-size: var(--linear-font-size-base); }
+.text-lg { font-size: var(--linear-font-size-lg); }
+.text-xl { font-size: var(--linear-font-size-xl); }
+.text-2xl { font-size: var(--linear-font-size-2xl); }
+.text-3xl { font-size: var(--linear-font-size-3xl); }
+.text-4xl { font-size: var(--linear-font-size-4xl); }
+.text-5xl { font-size: var(--linear-font-size-5xl); }
+
+/* 文本可读性实用类 */
+.max-w-text { max-width: var(--linear-text-max-width); }
+.leading-tight { line-height: var(--linear-line-height-tight); }
+.leading-normal { line-height: var(--linear-line-height-normal); }
+.leading-relaxed { line-height: var(--linear-line-height-relaxed); }
+.font-display { font-family: var(--linear-font-family-display); }
+.font-ui { font-family: var(--linear-font-family-ui); }
+
+/* 响应式字体大小 */
+@media (min-width: 768px) {
+  .md\:text-xl { font-size: var(--linear-font-size-xl); }
+  .md\:text-2xl { font-size: var(--linear-font-size-2xl); }
+  .md\:text-3xl { font-size: var(--linear-font-size-3xl); }
+  .md\:text-4xl { font-size: var(--linear-font-size-4xl); }
+}
+
+/* ===== 特效响应式降级 ===== */
+
+/* 在小屏幕上减少或移除复杂特效 */
+@media (max-width: 768px) {
+  .noise-texture::before {
+    opacity: 0.15; /* 降低噪点强度 */
+  }
+
+  .flow-bg,
+  .flow-bg-vertical,
+  .flow-bg-diagonal {
+    animation-duration: 20s; /* 减慢动画速度 */
+  }
+
+  .glass-effect {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+  }
+}
+
+/* 在性能较差的设备上进一步降级 */
+@media (max-width: 640px) {
+  .flow-bg,
+  .flow-bg-vertical,
+  .flow-bg-diagonal {
+    animation: none; /* 禁用流光动画 */
+  }
+
+  .hover-lift:hover {
+    transform: none; /* 禁用悬停提升效果 */
+  }
+
+  .glass-effect {
+    background: var(--linear-gray-800); /* 使用纯色替代玻璃效果 */
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+/* ===== 触摸设备优化 ===== */
+
+@media (hover: none) and (pointer: coarse) {
+  /* 触摸设备上增加点击区域 */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* 禁用悬停效果，使用激活状态 */
+  .hover-lift:active {
+    transform: translateY(-2px);
+  }
+
+  .hover-scale:active {
+    transform: scale(0.98);
+  }
+}
+
+/* ===== 打印样式 ===== */
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  /* 打印时移除背景和特效 */
+  .flow-bg,
+  .flow-bg-vertical,
+  .flow-bg-diagonal,
+  .noise-texture::before,
+  .glass-effect {
+    background: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    animation: none !important;
+  }
+
+  /* 打印时使用黑白颜色 */
+  * {
+    color: #000 !important;
+    background-color: #fff !important;
+  }
+}

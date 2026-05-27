@@ -1,0 +1,37 @@
+/* 电力GIS拓扑分析系统主题变量 */
+:root {
+  /* 主色调 */
+  --power-primary-dark: #1a237e;
+  --power-primary: #1976d2;
+  --power-primary-light: #64b5f6;
+
+  /* 辅助色 */
+  --power-warning: #ff9800;
+  --power-warning-light: #ffb74d;
+  --power-safe: #4caf50;
+  --power-safe-light: #81c784;
+  --power-electric-yellow: #ffeb3b;
+  --power-electric-yellow-light: #fff176;
+
+  /* 背景色 */
+  --power-bg-light: #f5f7fa;
+  --power-bg-white: #ffffff;
+  --power-bg-gray: #e0e0e0;
+
+  /* 文字色 */
+  --power-text-primary: #212121;
+  --power-text-secondary: #757575;
+  --power-text-light: #ffffff;
+
+  /* 边框色 */
+  --power-border: #bdbdbd;
+  --power-border-light: #e0e0e0;
+
+  /* 阴影 */
+  --power-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --power-shadow-heavy: 0 4px 16px rgba(0, 0, 0, 0.2);
+
+  /* 字体 */
+  --power-font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --power-font-title: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+}

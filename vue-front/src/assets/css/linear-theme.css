@@ -1,0 +1,156 @@
+/* Linear设计风格主题变量 - 电力GIS系统专用 */
+
+:root {
+  /* ===== 颜色系统 ===== */
+
+  /* Linear风格蓝色系（主色调） */
+  --linear-primary-50: #f0f9ff;
+  --linear-primary-100: #e0f2fe;
+  --linear-primary-200: #bae6fd;
+  --linear-primary-300: #7dd3fc;
+  --linear-primary-400: #38bdf8;
+  --linear-primary-500: #0ea5e9;
+  --linear-primary-600: #0284c7;
+  --linear-primary-700: #0369a1;
+  --linear-primary-800: #075985;
+  --linear-primary-900: #0c4a6e;
+
+  /* 中性色（暗色模式） */
+  --linear-gray-50: #f9fafb;
+  --linear-gray-100: #f3f4f6;
+  --linear-gray-200: #e5e7eb;
+  --linear-gray-300: #d1d5db;
+  --linear-gray-400: #9ca3af;
+  --linear-gray-500: #6b7280;
+  --linear-gray-600: #4b5563;
+  --linear-gray-700: #374151;
+  --linear-gray-800: #1f2937;
+  --linear-gray-900: #111827;
+  --linear-gray-950: #030712;
+
+  /* 功能色 */
+  --linear-success: #10b981;
+  --linear-warning: #f59e0b;
+  --linear-error: #ef4444;
+  --linear-info: #3b82f6;
+
+  /* 电力系统专用色（保持专业特性） */
+  --linear-power-primary: #1976d2;      /* 电力蓝 */
+  --linear-power-primary-dark: #1a237e; /* 深电力蓝 */
+  --linear-power-secondary: #ff9800;    /* 电力橙（警告） */
+  --linear-power-safe: #4caf50;         /* 电力绿（安全） */
+  --linear-power-electric: #ffeb3b;     /* 电力黄 */
+
+  /* 暗色模式背景渐变 */
+  --linear-gradient-primary: linear-gradient(135deg, #0c0e1a 0%, #111827 50%, #1a1f35 100%);
+  --linear-gradient-secondary: linear-gradient(135deg, rgba(25, 118, 210, 0.1) 0%, rgba(26, 35, 126, 0.05) 100%);
+  --linear-gradient-card: linear-gradient(145deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+
+  /* 玻璃态效果 */
+  --linear-glass-bg: rgba(30, 41, 59, 0.7);
+  --linear-glass-border: rgba(255, 255, 255, 0.1);
+  --linear-glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+  /* ===== 间距系统 ===== */
+  --linear-spacing-xs: 0.25rem;  /* 4px */
+  --linear-spacing-sm: 0.5rem;   /* 8px */
+  --linear-spacing-md: 1rem;     /* 16px */
+  --linear-spacing-lg: 1.5rem;   /* 24px */
+  --linear-spacing-xl: 2rem;     /* 32px */
+  --linear-spacing-2xl: 3rem;    /* 48px */
+  --linear-spacing-3xl: 4rem;    /* 64px */
+
+  /* ===== 圆角系统 ===== */
+  --linear-radius-sm: 0.25rem;   /* 4px */
+  --linear-radius-md: 0.5rem;    /* 8px */
+  --linear-radius-lg: 0.75rem;   /* 12px */
+  --linear-radius-xl: 1rem;      /* 16px */
+  --linear-radius-2xl: 1.5rem;   /* 24px */
+  --linear-radius-full: 9999px;
+
+  /* ===== 阴影系统 ===== */
+  --linear-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --linear-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --linear-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --linear-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --linear-shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* 发光阴影 */
+  --linear-glow-primary: 0 0 20px rgba(25, 118, 210, 0.3);
+  --linear-glow-secondary: 0 0 15px rgba(255, 152, 0, 0.3);
+  --linear-glow-safe: 0 0 15px rgba(76, 175, 80, 0.3);
+
+  /* ===== 字体系统 ===== */
+  /* 电力GIS系统专用字体 - 工业实用主义与现代科技结合 */
+  --linear-font-family-ui: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --linear-font-family-display: 'Archivo', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --linear-font-family-zh: 'Manrope', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  --linear-font-family: var(--linear-font-family-ui); /* 向后兼容 */
+
+  /* 字体大小 - 1.25模块化比例，增强层次对比度 */
+  --linear-font-size-xs: 0.75rem;    /* 12px */
+  --linear-font-size-sm: 0.875rem;   /* 14px */
+  --linear-font-size-base: 1rem;     /* 16px */
+  --linear-font-size-lg: 1.25rem;    /* 20px (之前: 1.125rem/18px) */
+  --linear-font-size-xl: 1.563rem;   /* 25px (之前: 1.25rem/20px) */
+  --linear-font-size-2xl: 1.953rem;  /* 31px (之前: 1.5rem/24px) */
+  --linear-font-size-3xl: 2.441rem;  /* 39px (之前: 1.875rem/30px) */
+  --linear-font-size-4xl: 3.052rem;  /* 49px (之前: 2.25rem/36px) */
+  --linear-font-size-5xl: 3.815rem;  /* 61px (之前: 3rem/48px) */
+
+  /* 字重 - 精确、分析、稳健 */
+  --linear-font-weight-light: 300;
+  --linear-font-weight-normal: 400;
+  --linear-font-weight-medium: 500;
+  --linear-font-weight-semibold: 600;
+  --linear-font-weight-bold: 700;
+  --linear-font-weight-extrabold: 800;
+
+  /* 行高 - 针对深色模式优化，浅色文本需要更多呼吸空间 */
+  --linear-line-height-tight: 1.25;
+  --linear-line-height-normal: 1.6;   /* 增加0.1以适应深色模式 */
+  --linear-line-height-relaxed: 1.85; /* 增加0.1以适应深色模式 */
+  --linear-line-height-display: 1.1;  /* 标题紧凑行高 */
+
+  /* 文本可读性 - 限制行宽以降低视觉疲劳 */
+  --linear-text-max-width: 65ch;
+
+  /* ===== 动画速度 ===== */
+  --linear-transition-fast: 150ms;
+  --linear-transition-normal: 300ms;
+  --linear-transition-slow: 500ms;
+
+  /* ===== 响应式断点 ===== */
+  --linear-breakpoint-sm: 640px;
+  --linear-breakpoint-md: 768px;
+  --linear-breakpoint-lg: 1024px;
+  --linear-breakpoint-xl: 1280px;
+  --linear-breakpoint-2xl: 1536px;
+
+  /* ===== 布局 ===== */
+  --linear-container-max-width: 1280px;
+  --linear-sidebar-width: 260px;
+  --linear-header-height: 64px;
+
+  /* ===== 语义化变量（向后兼容） ===== */
+  --power-primary: var(--linear-power-primary);
+  --power-primary-dark: var(--linear-power-primary-dark);
+  --power-warning: var(--linear-power-secondary);
+  --power-safe: var(--linear-power-safe);
+  --power-electric-yellow: var(--linear-power-electric);
+  --power-bg-light: var(--linear-gray-900);
+  --power-bg-white: var(--linear-gray-800);
+  --power-text-primary: var(--linear-gray-100);
+  --power-text-secondary: var(--linear-gray-400);
+  --power-text-light: var(--linear-gray-50);
+  --power-border: var(--linear-gray-700);
+  --power-shadow: var(--linear-shadow-md);
+  --power-font-family: var(--linear-font-family-zh);
+}
+
+/* 暗色模式增强（确保全站暗色） */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}

@@ -1,0 +1,57 @@
+# Dependency & build outputs
+node_modules/
+dist/
+build/
+target/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tsbuildinfo
+
+# Local environments
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Large datasets & analysis outputs
+*.csv
+*.geojson
+*.jsonl
+*.png
+*.jpg
+*.jpeg
+
+# Exclude JSON files except frontend configs
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!tsconfig.node.json
+!tsconfig.app.json
+!java-front/src/assets/**/*.json
+!java-front/public/
+!java-front/public/maps/
+!java-front/public/maps/**/*.json
+
+# Special project directories
+.agents/
+.codex/
+*.db
+*.db.backup
